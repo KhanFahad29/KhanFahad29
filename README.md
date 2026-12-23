@@ -1,3 +1,7 @@
+# 💫 Hi 👋, I'm Hafiz Muhammad Fahad Ullah Khan 
+**A passionate Software Engineer || Wordpress Developer || Pakistan**
+
+Email Me 👉 ✉️ **fahadullahkhan2@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=61560458949120) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2Fkfahadd._.29%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFhUU95SE5Fbmp2Q3JWdEpDc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH6zlqfYYhZx2A0v0gbxUWh2PJ5P5XbLMxqJanXeFHoD33XQvPl6dcAWtO7ir_aem_QL_1oJWj-n_wsOjs4Xmz8g&h=AUDV9A-8sxVrckYyfsWtN2QJ-Z6rQgnIaW_FQ1qRmC0vKYlUFG5pwrkNA-aSbiORZreULJOkfenB0E6j0mUoW01BdF3GNdfThZhhCrQdP06I2StDInUGpoedsBJQ2SUhq3ZPV-poy6D_jXosZ8d0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/hafiz-muhammad-fahad-ullah-khan/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:fahadullahkhan29@gmail.com) 
